@@ -3,6 +3,9 @@
 > 《Web 前端技术》期末考核作品 —— 一个以中国非物质文化遗产为主题的展示型网站。
 > 纯手写 HTML / CSS / JavaScript，**不使用任何第三方框架**，双击 `index.html` 即可离线浏览。
 
+- **在线预览（GitHub Pages）**：<https://ccc2555-wq.github.io/feiyi-craft/>
+- **源码仓库**：<https://github.com/ccc2555-wq/feiyi-craft>
+
 ---
 
 ## 一、目录结构
