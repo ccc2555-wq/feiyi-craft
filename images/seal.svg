@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <filter id="rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#rough)">
+    <rect x="8" y="8" width="184" height="184" rx="10" fill="#a8261f"/>
+    <rect x="20" y="20" width="160" height="160" rx="6" fill="none" stroke="#f7f1e4" stroke-width="5"/>
+    <!-- 篆书「非」 -->
+    <g stroke="#f7f1e4" stroke-width="11" stroke-linecap="square" fill="none">
+      <path d="M76 52 L76 148"/>
+      <path d="M124 52 L124 148"/>
+      <path d="M42 68 L76 68"/>
+      <path d="M42 100 L76 100"/>
+      <path d="M42 132 L76 132"/>
+      <path d="M124 68 L158 68"/>
+      <path d="M124 100 L158 100"/>
+      <path d="M124 132 L158 132"/>
+    </g>
+  </g>
+</svg>

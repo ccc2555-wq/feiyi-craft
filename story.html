@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="三位非遗传承人的故事，以及一个可以向他们留下寄语的互动表单。">
+  <title>传承故事 | 非遗里的中国 · 匠心</title>
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="icon" href="images/seal.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- ==================== 页头导航 ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="非遗里的中国 · 匠心，返回首页">
+        <img class="brand__seal" src="images/seal.svg" alt="站点印章标识">
+        <span class="brand__text">
+          <span class="brand__name">非遗里的中国</span>
+          <span class="brand__sub">Craft · Heritage</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="heritage.html">非遗名录</a></li>
+          <li><a href="crafts.html">匠心技艺</a></li>
+          <li><a href="story.html" class="is-active" aria-current="page">传承故事</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="header-cta" href="#message">留下寄语</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ==================== 页面横幅 ==================== -->
+    <section class="page-hero">
+      <div class="page-hero__media" aria-hidden="true">
+        <img src="images/hero.jpg" alt="">
+      </div>
+      <div class="page-hero__inner">
+        <nav class="crumbs" aria-label="面包屑导航">
+          <a href="index.html">首页</a><span>/</span><span>传承故事</span>
+        </nav>
+        <h1 class="page-hero__title">技艺的<span style="color:var(--cinnabar)">人</span>，<br>与技艺的<span style="color:var(--cinnabar)">日子</span></h1>
+        <p class="page-hero__desc">
+          名录记录项目，传承人记录手艺。这一页是三位手艺人普通的一天：他们没有传奇，
+          只有重复；而重复本身，就是非遗得以延续的方式。
+        </p>
+        <div class="page-hero__meta">
+          <span>口述整理 · 2024—2026</span>
+          <span>教学演示内容</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 一、传承人 ==================== -->
+    <section class="section" aria-labelledby="masterTitle">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">The Makers</p>
+          <h2 class="section-title" id="masterTitle">三位<em>手艺人</em></h2>
+          <p class="section-desc">以下人物为教学演示而虚构，原型取自各地非遗传承人的真实口述记录。</p>
+        </div>
+
+        <div class="master-grid">
+          <article class="master reveal">
+            <img class="master__avatar" src="images/papercut.jpg" alt="剪纸作品">
+            <div>
+              <h3 class="master__name">周素云</h3>
+              <p class="master__role">剪纸 · 市级代表性传承人</p>
+              <p class="master__text">
+                七岁跟着外婆学剪窗花，一剪五十二年。她说最难的不是花样，是“等纸听话”：
+                心浮的时候，剪刀会自己拐弯。
+              </p>
+            </div>
+          </article>
+
+          <article class="master reveal" data-delay="1">
+            <img class="master__avatar" src="images/opera.jpg" alt="戏曲演员妆容">
+            <div>
+              <h3 class="master__name">沈玉笙</h3>
+              <p class="master__role">昆曲 · 一级演员</p>
+              <p class="master__text">
+                十四岁入科班，一句“原来姹紫嫣红开遍”唱了三十年。每天清晨吊嗓四十分钟，
+                风雨不改，嗓子是她的乐器，也是她的工具。
+              </p>
+            </div>
+          </article>
+
+          <article class="master reveal" data-delay="2">
+            <img class="master__avatar" src="images/celadon.jpg" alt="青瓷作品">
+            <div>
+              <h3 class="master__name">陈守拙</h3>
+              <p class="master__role">龙泉青瓷 · 烧成师傅</p>
+              <p class="master__text">
+                守窑二十九年，能凭火焰颜色判断窑温。他承认自己仍会烧坏东西，
+                “不然就不是柴窑了。”
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 二、采访手记（图文） ==================== -->
+    <section class="section section--paper" aria-labelledby="noteTitle">
+      <div class="wrap">
+        <div class="split">
+          <div class="split__media reveal">
+            <span class="split__index">04</span>
+            <img src="images/temple.jpg" alt="中式建筑梁架与斗拱，象征技艺之间的咬合与传承">
+          </div>
+          <div class="split__text reveal" data-delay="1">
+            <p class="eyebrow">Field Note</p>
+            <h2 class="split__title" id="noteTitle">采访手记：<br>“你们能来，我就高兴”</h2>
+            <p>
+              我们去的那天下午，周素云正在剪一幅两米长的《百子图》。桌上摊着二十层红纸，
+              四角用纸捻钉住。她从最里面的窗格开始剪，剪刀几乎不离纸，纸在指间转，
+              刀口走得比说话还快。
+            </p>
+            <p>
+              问到她带过多少徒弟，她停了一下说：正式的三个，来玩的几十个，坚持下来的，
+              一个。她说这话时没有抱怨的意思，只是把剪下的碎纸归拢成一堆，像收拾一件很平常的事。
+            </p>
+            <ul class="def-list">
+              <li><span class="def-list__key">年龄</span><span class="def-list__val">62 岁，学艺 52 年</span></li>
+              <li><span class="def-list__key">日常</span><span class="def-list__val">每天 6:30 起，剪到午后；晚上给社区孩子上公益课</span></li>
+              <li><span class="def-list__key">心愿</span><span class="def-list__val">“想把这套老样子整理成图谱，别让它跟着我走。”</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 三、寄语表单 ==================== -->
+    <section class="section" id="message" aria-labelledby="formTitle">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Leave a Word</p>
+          <h2 class="section-title" id="formTitle">给他们<em>留一句话</em></h2>
+          <p class="section-desc">
+            表单完全在浏览器本地运行：提交后寄语会即时出现在下方，并保存在你自己的浏览器里，
+            不会上传到任何服务器。
+          </p>
+        </div>
+
+        <div class="form-card reveal" data-delay="1">
+          <!-- novalidate：关闭浏览器默认校验，改用自定义提示 -->
+          <form id="noteForm" novalidate>
+            <div class="form-grid">
+              <!-- 姓名 -->
+              <div class="field" data-field="name">
+                <label for="name">你的称呼 <b>*</b></label>
+                <input type="text" id="name" name="name" placeholder="如：阿砚" autocomplete="name">
+                <p class="field__error" data-error-for="name"></p>
+              </div>
+
+              <!-- 邮箱 -->
+              <div class="field" data-field="email">
+                <label for="email">电子邮箱 <b>*</b></label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email">
+                <p class="field__error" data-error-for="email"></p>
+              </div>
+
+              <!-- 所在城市 -->
+              <div class="field" data-field="city">
+                <label for="city">所在城市</label>
+                <select id="city" name="city">
+                  <option value="">请选择</option>
+                  <option>北京</option>
+                  <option>苏州</option>
+                  <option>杭州</option>
+                  <option>成都</option>
+                  <option>其他城市</option>
+                </select>
+              </div>
+
+              <!-- 参观日期 -->
+              <div class="field" data-field="date">
+                <label for="visitDate">计划参观日期</label>
+                <input type="date" id="visitDate" name="visitDate">
+              </div>
+
+              <!-- 身份（单选） -->
+              <div class="field field--full">
+                <span class="field__label">你的身份</span>
+                <div class="choice-row">
+                  <label class="choice"><input type="radio" name="role" value="学生" checked> 学生</label>
+                  <label class="choice"><input type="radio" name="role" value="教师"> 教师</label>
+                  <label class="choice"><input type="radio" name="role" value="手艺人"> 手艺人</label>
+                  <label class="choice"><input type="radio" name="role" value="爱好者"> 传统文化爱好者</label>
+                </div>
+              </div>
+
+              <!-- 感兴趣的门类（多选） -->
+              <div class="field field--full">
+                <span class="field__label">感兴趣的门类（可多选）</span>
+                <div class="choice-row">
+                  <label class="choice"><input type="checkbox" name="interest" value="传统美术"> 传统美术</label>
+                  <label class="choice"><input type="checkbox" name="interest" value="传统技艺"> 传统技艺</label>
+                  <label class="choice"><input type="checkbox" name="interest" value="传统戏剧"> 传统戏剧</label>
+                  <label class="choice"><input type="checkbox" name="interest" value="传统音乐"> 传统音乐</label>
+                  <label class="choice"><input type="checkbox" name="interest" value="民俗"> 民俗</label>
+                </div>
+              </div>
+
+              <!-- 印象评分（滑块） -->
+              <div class="field field--full">
+                <label for="score">给这个站点打个分</label>
+                <input type="range" id="score" name="score" min="1" max="5" step="1" value="5">
+                <p class="range-value">当前选择：<span id="scoreValue">5</span> 分</p>
+              </div>
+
+              <!-- 寄语 -->
+              <div class="field field--full" data-field="message">
+                <label for="messageText">想说的话 <b>*</b></label>
+                <textarea id="messageText" name="message" placeholder="可以是对某位手艺人的问候，也可以是你对非遗的一点想法……（不少于 5 个字）"></textarea>
+                <p class="field__error" data-error-for="messageText"></p>
+              </div>
+
+              <!-- 同意条款 -->
+              <div class="field field--full" data-field="agree">
+                <label class="choice">
+                  <input type="checkbox" id="agree" name="agree">
+                  我同意将这条寄语保存在本机浏览器中，仅用于页面展示
+                </label>
+                <p class="field__error" data-error-for="agree"></p>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--solid">
+                <span>提交寄语</span><span class="btn__arrow" aria-hidden="true">→</span>
+              </button>
+              <button type="reset" class="btn btn--ghost" id="resetBtn">
+                <span>清空重填</span>
+              </button>
+              <p class="form-hint">提交后可在下方看到自己的留言，刷新页面依然保留。</p>
+            </div>
+
+            <p class="form-toast" id="formToast" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- 留言墙 -->
+          <div id="notesWrap" aria-live="polite">
+            <h3 class="section-desc" style="margin:34px 0 0;font-family:var(--font-serif);font-size:15px;letter-spacing:.16em;color:var(--ink-2);">
+              寄语墙 · <span id="notesCount">0</span> 条
+            </h3>
+            <div class="notes" id="notes"></div>
+            <p class="notes-empty" id="notesEmpty">还没有人留言，成为第一个吧。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 四、结尾引用 ==================== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <blockquote class="pull-quote reveal">
+          <p>“我们不是在做一件旧东西，<br>而是在用它，和今天的人说话。”</p>
+          <cite>—— 陈守拙 · 谈青瓷的当代设计</cite>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer" id="colophon">
+    <div class="wrap">
+      <div class="site-footer__top">
+        <div class="footer-brand">
+          <p class="footer-brand__name">
+            <img src="images/seal.svg" alt="">
+            非遗里的中国 · 匠心
+          </p>
+          <p>
+            一个以中国非物质文化遗产为主题的展示型站点。站内图片、音乐与视频均取自
+            公开网络素材，逐项来源见 <a href="CREDITS.md" style="color:var(--cinnabar)">素材说明</a>。
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>站内导航</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="heritage.html">非遗名录</a></li>
+            <li><a href="crafts.html">匠心技艺</a></li>
+            <li><a href="story.html">传承故事</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>延伸阅读</h4>
+          <ul>
+            <li><a href="https://www.ihchina.cn/" target="_blank" rel="noopener">中国非物质文化遗产网</a></li>
+            <li><a href="https://www.unesco.org/zh/ich" target="_blank" rel="noopener">联合国教科文组织 · 非遗</a></li>
+            <li><a href="https://www.dpm.org.cn/" target="_blank" rel="noopener">故宫博物院</a></li>
+            <li><a href="ai.txt" target="_blank">本站 AI 提示词记录</a></li>
+            <li><a href="CREDITS.md" target="_blank">素材来源与授权</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>联系我们</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:282718538@qq.com">282718538@qq.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1z"/></svg>
+              <span>+86 159 8415 2371</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span id="year">2026</span> 非遗里的中国 · 匠心 ｜ 本站为 Web 前端课程期末作业，内容仅用于教学演示</p>
+        <p>
+          网页设计与制作：<a href="story.html">曹煜林</a>（计科 17 班）｜
+          <a href="https://github.com/ccc2555-wq/feiyi-craft" target="_blank" rel="noopener">GitHub 仓库</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="回到页面顶部">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6"/>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

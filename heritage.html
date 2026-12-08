@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="按门类浏览中国国家级非物质文化遗产代表性项目：剪纸、皮影戏、昆曲、龙泉青瓷、南京云锦、香山帮营造技艺、古琴艺术、二十四节气。">
+  <title>非遗名录 | 非遗里的中国 · 匠心</title>
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="icon" href="images/seal.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- ==================== 页头导航 ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="非遗里的中国 · 匠心，返回首页">
+        <img class="brand__seal" src="images/seal.svg" alt="站点印章标识">
+        <span class="brand__text">
+          <span class="brand__name">非遗里的中国</span>
+          <span class="brand__sub">Craft · Heritage</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="heritage.html" class="is-active" aria-current="page">非遗名录</a></li>
+          <li><a href="crafts.html">匠心技艺</a></li>
+          <li><a href="story.html">传承故事</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="header-cta" href="story.html#message">留下寄语</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ==================== 页面横幅 ==================== -->
+    <section class="page-hero">
+      <div class="page-hero__media" aria-hidden="true">
+        <img src="images/hero.jpg" alt="">
+      </div>
+      <div class="page-hero__inner">
+        <nav class="crumbs" aria-label="面包屑导航">
+          <a href="index.html">首页</a><span>/</span><span>非遗名录</span>
+        </nav>
+        <h1 class="page-hero__title">名录，是<b style="font-weight:600;color:var(--cinnabar)">被看见</b>的第一步</h1>
+        <p class="page-hero__desc">
+          中国的非遗保护采用“国家 + 省 + 市 + 县”四级名录体系。下面是八个具有代表性的国家级项目，
+          点击分类可以快速筛选，文末还附有一份可横向滚动的名录数据表。
+        </p>
+        <div class="page-hero__meta">
+          <span>共 10 个门类</span>
+          <span>国家级项目 1557 项</span>
+          <span>人类非遗 44 项</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 一、分类筛选 + 卡片 ==================== -->
+    <section class="section section--tight" aria-labelledby="listTitle">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Catalogue</p>
+          <h2 class="section-title" id="listTitle">按门类<em>翻阅</em></h2>
+        </div>
+
+        <!-- 筛选按钮组：data-filter 与卡片 data-category 对应 -->
+        <div class="filters reveal" role="group" aria-label="按门类筛选项目">
+          <button class="filter-btn is-active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="art" aria-pressed="false">传统美术</button>
+          <button class="filter-btn" data-filter="drama" aria-pressed="false">传统戏剧</button>
+          <button class="filter-btn" data-filter="craft" aria-pressed="false">传统技艺</button>
+          <button class="filter-btn" data-filter="music" aria-pressed="false">传统音乐</button>
+          <button class="filter-btn" data-filter="folk" aria-pressed="false">民俗</button>
+        </div>
+
+        <p class="filter-count" id="filterCount">当前显示 <b>8</b> 个项目</p>
+
+        <div class="card-grid card-grid--3" id="heritageGrid">
+          <!-- 1 剪纸 -->
+          <article class="card reveal" data-category="art">
+            <div class="card__media">
+              <span class="card__index">壹</span>
+              <img src="images/papercut.jpg" alt="红色团花剪纸，中心双喜纹样，八向对称">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">中国剪纸<small>Paper Cutting</small></h3>
+              <p class="card__text">以剪、刻在纸上镂空成画，窗花、门笺、灯花、礼花各有其用。北方粗犷、南方纤秀。</p>
+              <div class="card__foot">
+                <span class="tag">传统美术</span>
+                <span>2009 · 人类非遗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 皮影戏 -->
+          <article class="card reveal" data-category="drama" data-delay="1">
+            <div class="card__media">
+              <span class="card__index">贰</span>
+              <img src="images/shadow.jpg" alt="皮影影人特写，彩色皮革镂刻，灯光透出孔洞">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">皮影戏<small>Shadow Puppetry</small></h3>
+              <p class="card__text">驴皮或牛皮经刮、刻、染、熨，制成可活动的影人；灯下白幕，一人可演千军万马。</p>
+              <div class="card__foot">
+                <span class="tag">传统戏剧</span>
+                <span>2011 · 人类非遗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 昆曲 -->
+          <article class="card reveal" data-category="drama" data-delay="2">
+            <div class="card__media">
+              <span class="card__index">叁</span>
+              <img src="images/opera.jpg" alt="戏曲演员妆容与点翠头面特写">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">昆曲<small>Kunqu Opera</small></h3>
+              <p class="card__text">“水磨调”一字数转，笛、笙、琵琶相和。2001 年成为首批“人类口头和非物质遗产代表作”。</p>
+              <div class="card__foot">
+                <span class="tag">传统戏剧</span>
+                <span>2001 · 首批</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 龙泉青瓷 -->
+          <article class="card reveal" data-category="craft">
+            <div class="card__media">
+              <span class="card__index">肆</span>
+              <img src="images/celadon.jpg" alt="龙泉青瓷三足炉，粉青釉色，木案上陈列">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">龙泉青瓷烧制技艺<small>Longquan Celadon</small></h3>
+              <p class="card__text">粉青、梅子青两类釉色为世所重，一次烧成，釉层的厚薄全凭经验判断火候。</p>
+              <div class="card__foot">
+                <span class="tag">传统技艺</span>
+                <span>2009 · 人类非遗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 南京云锦 -->
+          <article class="card reveal" data-category="craft" data-delay="1">
+            <div class="card__media">
+              <span class="card__index">伍</span>
+              <img src="images/brocade.jpg" alt="红色织锦纹样局部，缠枝花卉与金线">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">南京云锦织造技艺<small>Yunjin Brocade</small></h3>
+              <p class="card__text">大花楼木织机需两人配合，一天仅能织出五六厘米，“寸锦寸金”由此而来。</p>
+              <div class="card__foot">
+                <span class="tag">传统技艺</span>
+                <span>2009 · 人类非遗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 香山帮营造 -->
+          <article class="card reveal" data-category="craft" data-delay="2">
+            <div class="card__media">
+              <span class="card__index">陆</span>
+              <img src="images/temple.jpg" alt="中式建筑斗拱与飞檐，木构件咬合不用一钉">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">香山帮传统建筑营造技艺<small>Mortise &amp; Tenon</small></h3>
+              <p class="card__text">不用一钉一铆，以榫卯咬合立起厅堂楼阁；木作、砖作、石作、漆作各司其职。</p>
+              <div class="card__foot">
+                <span class="tag">传统技艺</span>
+                <span>2009 · 人类非遗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7 古琴艺术 -->
+          <article class="card reveal" data-category="music">
+            <div class="card__media">
+              <span class="card__index">柒</span>
+              <img src="images/guqin.jpg" alt="古琴七弦与琴面徽位特写">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">古琴艺术<small>Guqin</small></h3>
+              <p class="card__text">七弦十三徽，散、按、泛三种音色。琴曲三千，现存谱集一百五十余部。</p>
+              <div class="card__foot">
+                <span class="tag">传统音乐</span>
+                <span>2003 · 人类非遗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8 二十四节气 -->
+          <article class="card reveal" data-category="folk" data-delay="1">
+            <div class="card__media">
+              <span class="card__index">捌</span>
+              <img src="images/landscape.jpg" alt="桂林喀斯特山峦与天色，象征节令流转">
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">二十四节气<small>24 Solar Terms</small></h3>
+              <p class="card__text">以太阳周年运动划分时令，指导农事与日常起居，被称为“中国的第五大发明”。</p>
+              <div class="card__foot">
+                <span class="tag">民俗</span>
+                <span>2016 · 人类非遗</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 二、名录数据表 ==================== -->
+    <section class="section section--paper" aria-labelledby="tableTitle">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Data Sheet</p>
+          <h2 class="section-title" id="tableTitle">八个项目的<em>入选轨迹</em></h2>
+          <p class="section-desc">表格可横向滚动查看。人类非遗一栏指列入联合国教科文组织名录的年份。</p>
+        </div>
+
+        <div class="table-card reveal" data-delay="1">
+          <table class="data-table" id="heritageTable">
+            <caption>国家级非物质文化遗产代表性项目（节选）</caption>
+            <thead>
+              <tr>
+                <th scope="col">项目名称</th>
+                <th scope="col">门类</th>
+                <th scope="col">国家级批次</th>
+                <th scope="col">人类非遗</th>
+                <th scope="col">主要申报地区</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>中国剪纸</td>
+                <td><span class="tag">传统美术</span></td>
+                <td>第一批 · 2006</td>
+                <td>2009</td>
+                <td>河北蔚县、江苏扬州、陕西延安等</td>
+              </tr>
+              <tr>
+                <td>皮影戏</td>
+                <td><span class="tag">传统戏剧</span></td>
+                <td>第一批 · 2006</td>
+                <td>2011</td>
+                <td>陕西华县、河北唐山、甘肃环县等</td>
+              </tr>
+              <tr>
+                <td>昆曲</td>
+                <td><span class="tag">传统戏剧</span></td>
+                <td>第一批 · 2006</td>
+                <td>2001（首批）</td>
+                <td>江苏昆山、苏州，浙江永嘉</td>
+              </tr>
+              <tr>
+                <td>龙泉青瓷烧制技艺</td>
+                <td><span class="tag">传统技艺</span></td>
+                <td>第一批 · 2006</td>
+                <td>2009</td>
+                <td>浙江龙泉、庆元</td>
+              </tr>
+              <tr>
+                <td>南京云锦织造技艺</td>
+                <td><span class="tag">传统技艺</span></td>
+                <td>第一批 · 2006</td>
+                <td>2009</td>
+                <td>江苏南京</td>
+              </tr>
+              <tr>
+                <td>香山帮传统建筑营造技艺</td>
+                <td><span class="tag">传统技艺</span></td>
+                <td>第一批 · 2006</td>
+                <td>2009</td>
+                <td>江苏苏州</td>
+              </tr>
+              <tr>
+                <td>古琴艺术</td>
+                <td><span class="tag">传统音乐</span></td>
+                <td>第一批 · 2006</td>
+                <td>2003</td>
+                <td>北京、江苏、四川、山东等</td>
+              </tr>
+              <tr>
+                <td>二十四节气</td>
+                <td><span class="tag">民俗</span></td>
+                <td>第四批 · 2014</td>
+                <td>2016</td>
+                <td>全国</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="5">※ 国家级名录已公布五批，合计 1557 项、3610 个子项；本表仅节选八个项目用于教学演示。</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 三、传承路径（有序列表） + 名录读法（无序列表） ==================== -->
+    <section class="section" aria-labelledby="pathTitle">
+      <div class="wrap">
+        <div class="split">
+          <div class="split__text reveal">
+            <p class="eyebrow">How It Lives On</p>
+            <h2 class="split__title" id="pathTitle">一门手艺<br>靠什么活下来</h2>
+            <p>
+              非遗的传承不是把成品放进库房，而是把方法留在人身上。它大致走过四条路径，
+              每一条都对应着不同的风险与可能。
+            </p>
+
+            <!-- 有序列表：传承方式 -->
+            <ol style="margin-top:22px;counter-reset:step;">
+              <li style="position:relative;padding:14px 0 14px 46px;border-bottom:1px solid var(--line-soft);">
+                <span style="position:absolute;left:0;top:12px;font-family:var(--font-serif);font-size:22px;color:var(--gold-deep);">一</span>
+                <strong style="font-family:var(--font-serif);letter-spacing:.08em;">师徒制</strong>
+                <span style="display:block;font-size:14px;color:var(--ink-2);">口传心授，三年学徒、五年半足，手上功夫靠日复一日的重复。</span>
+              </li>
+              <li style="position:relative;padding:14px 0 14px 46px;border-bottom:1px solid var(--line-soft);">
+                <span style="position:absolute;left:0;top:12px;font-family:var(--font-serif);font-size:22px;color:var(--gold-deep);">二</span>
+                <strong style="font-family:var(--font-serif);letter-spacing:.08em;">家族传承</strong>
+                <span style="display:block;font-size:14px;color:var(--ink-2);">技艺随血脉延续，稳定性强，但也容易因后代改行而中断。</span>
+              </li>
+              <li style="position:relative;padding:14px 0 14px 46px;border-bottom:1px solid var(--line-soft);">
+                <span style="position:absolute;left:0;top:12px;font-family:var(--font-serif);font-size:22px;color:var(--gold-deep);">三</span>
+                <strong style="font-family:var(--font-serif);letter-spacing:.08em;">院校培养</strong>
+                <span style="display:block;font-size:14px;color:var(--ink-2);">进入中职、高校课程，系统化传授理论与技法，规模扩大但易失个性。</span>
+              </li>
+              <li style="position:relative;padding:14px 0 14px 46px;">
+                <span style="position:absolute;left:0;top:12px;font-family:var(--font-serif);font-size:22px;color:var(--gold-deep);">四</span>
+                <strong style="font-family:var(--font-serif);letter-spacing:.08em;">生产性保护</strong>
+                <span style="display:block;font-size:14px;color:var(--ink-2);">让技艺回到市场，以订单养手艺，需在“卖得动”与“不走样”之间取平衡。</span>
+              </li>
+            </ol>
+          </div>
+
+          <div class="split__text reveal" data-delay="1">
+            <p class="eyebrow">Reading Guide</p>
+            <h2 class="split__title">名录该怎么读</h2>
+            <p>看懂一份非遗名录，可以从三个维度切入：</p>
+
+            <!-- 无序列表 -->
+            <ul class="def-list" style="margin-top:18px;">
+              <li>
+                <span class="def-list__key">门类</span>
+                <span class="def-list__val">项目属于哪一类传统表现形式，共十个门类，决定保护方式。</span>
+              </li>
+              <li>
+                <span class="def-list__key">级别</span>
+                <span class="def-list__val">国家级、省级、市级、县级四级，级别越高，对应保护资源越多。</span>
+              </li>
+              <li>
+                <span class="def-list__key">传承人</span>
+                <span class="def-list__val">每个项目背后有认定的代表性传承人，他们才是技艺真正的载体。</span>
+              </li>
+            </ul>
+
+            <p style="margin-top:22px;font-size:13.5px;color:var(--ink-3);">
+              提示：名录中的“项目”是群体概念，“传承人”是个体概念，两者不可混为一谈。
+            </p>
+
+            <a class="btn" href="crafts.html" style="margin-top:26px;">
+              <span>看技艺如何一步步成形</span><span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 四、引用块 ==================== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <blockquote class="pull-quote reveal">
+          <p>“保护非遗，不是把它固定成标本，<br>而是让它在今天的生活里，仍然有用。”</p>
+          <cite>—— 关于“活态传承”的一种共识</cite>
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 页脚 ==================== -->
+  <footer class="site-footer" id="colophon">
+    <div class="wrap">
+      <div class="site-footer__top">
+        <div class="footer-brand">
+          <p class="footer-brand__name">
+            <img src="images/seal.svg" alt="">
+            非遗里的中国 · 匠心
+          </p>
+          <p>
+            一个以中国非物质文化遗产为主题的展示型站点。站内图片、音乐与视频均取自
+            公开网络素材，逐项来源见 <a href="CREDITS.md" style="color:var(--cinnabar)">素材说明</a>。
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>站内导航</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="heritage.html">非遗名录</a></li>
+            <li><a href="crafts.html">匠心技艺</a></li>
+            <li><a href="story.html">传承故事</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>延伸阅读</h4>
+          <ul>
+            <li><a href="https://www.ihchina.cn/" target="_blank" rel="noopener">中国非物质文化遗产网</a></li>
+            <li><a href="https://www.unesco.org/zh/ich" target="_blank" rel="noopener">联合国教科文组织 · 非遗</a></li>
+            <li><a href="https://www.dpm.org.cn/" target="_blank" rel="noopener">故宫博物院</a></li>
+            <li><a href="ai.txt" target="_blank">本站 AI 提示词记录</a></li>
+            <li><a href="CREDITS.md" target="_blank">素材来源与授权</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>联系我们</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              <a href="mailto:282718538@qq.com">282718538@qq.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a1 1 0 01-1 1A16 16 0 014 5a1 1 0 011-1z"/></svg>
+              <span>+86 159 8415 2371</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span id="year">2026</span> 非遗里的中国 · 匠心 ｜ 本站为 Web 前端课程期末作业，内容仅用于教学演示</p>
+        <p>
+          网页设计与制作：<a href="story.html">曹煜林</a>（计科 17 班）｜
+          <a href="https://github.com/ccc2555-wq/feiyi-craft" target="_blank" rel="noopener">GitHub 仓库</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="回到页面顶部">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6"/>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
